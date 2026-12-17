@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "qrc-capacities: companion code to 'What can a reservoir compute? Revealing computational structure from quantum dynamics'"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Jeanfavre
+    given-names: Maxime
+    affiliation: "Department of Applied Physics, University of Geneva"
+  - family-names: Marković
+    given-names: Danijela
+    affiliation: "Laboratoire Albert Fert, CNRS, Thales, Université Paris-Saclay"
+  - family-names: Haack
+    given-names: Géraldine
+    affiliation: "Department of Applied Physics, University of Geneva"
+preferred-citation:
+  type: article
+  title: "What can a reservoir compute? Revealing computational structure from quantum dynamics"
+  year: 2026
+  authors:
+    - family-names: Jeanfavre
+      given-names: Maxime
+    - family-names: Marković
+      given-names: Danijela
+    - family-names: Haack
+      given-names: Géraldine
